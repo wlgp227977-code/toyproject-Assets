@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: aa899b0b010b87b4c82f41296ecaeba7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 177248
+  packageName: FPS Weapon - MCX
+  packageVersion: 1.0
+  assetPath: Assets/DelthorGames/AKM/Materials/MCX_Mat.mat
+  uploadId: 385823
