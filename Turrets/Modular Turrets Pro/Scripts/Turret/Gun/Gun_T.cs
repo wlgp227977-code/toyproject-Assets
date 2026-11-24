@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace ProjectZima.PolygonModularTurretsPack
 {
-    public class Gun : MonoBehaviour
+    public class Gun_T : MonoBehaviour
     {
         [Tooltip("Object for determine to instantiate the projectile prefab")]
         public GameObject muzzleObject;

@@ -14,7 +14,7 @@ namespace ProjectZima.PolygonModularTurretsPack
         {
             foreach (GameObject gun in gunPrefabs)
             {
-                Gun myGunScript = gun.GetComponent<Gun>();
+                Gun_T myGunScript = gun.GetComponent<Gun_T>();
                 if (myGunScript != null)
                 {
                     myGunScript.Fire(projectilePrefab, firingSound, muzzleVFX, muzzleVFXDuration);

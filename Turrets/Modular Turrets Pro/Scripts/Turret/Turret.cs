@@ -93,8 +93,8 @@ namespace ProjectZima.PolygonModularTurretsPack
             InvokeRepeating("Fire", 0.0f, fireTick);
 
             // Activate all barrels
-            Gun[] guns = GetComponentsInChildren<Gun>();
-            foreach (Gun gun in guns)
+            Gun_T[] guns = GetComponentsInChildren<Gun_T>();
+            foreach (Gun_T gun in guns)
             {
                 if (gun == null)
                 {

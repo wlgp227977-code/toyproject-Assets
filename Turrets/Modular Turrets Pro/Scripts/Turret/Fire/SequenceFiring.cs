@@ -24,7 +24,7 @@ namespace ProjectZima.PolygonModularTurretsPack
                     lastFiringGunIndex++;
                 }
 
-                Gun myGunScript = gunPrefabs[lastFiringGunIndex].GetComponent<Gun>();
+                Gun_T myGunScript = gunPrefabs[lastFiringGunIndex].GetComponent<Gun_T>();
                 if (myGunScript != null)
                 {
                     myGunScript.Fire(projectilePrefab, firingSound, muzzleVFX, muzzleVFXDuration);
